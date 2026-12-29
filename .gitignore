@@ -1,0 +1,2 @@
+# Exclude earlier noisy 100 MHz captures (21-223 MB each; exceeds GitHub's 100 MB limit)
+captures/legacy_noisy_100mhz/
